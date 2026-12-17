@@ -1,0 +1,32 @@
+mode = "light"
+
+# A theme in the colours of a certain android's menu screens: paper, ink and one muted red.
+accent = "#4e4b42"
+selection = "#bab5a1"
+muted = "#9c977f"
+
+background = "#dad4bb"
+dark_background = "#cdc8b0"
+darker_background = "#b4af99"
+lighter_background = "#e3dec8"
+
+foreground = "#4e4b42"
+dark_foreground = "#7b7666"
+light_foreground = "#57544a"
+bright_foreground = "#3a3832"
+
+red = "#c55b45"
+yellow = "#a8893a"
+orange = "#b8724a"
+green = "#6f7d4f"
+cyan = "#5f7f7a"
+blue = "#5a6b7c"
+magenta = "#87657a"
+brown = "#7a5f45"
+
+bright_red = "#d06a52"
+bright_yellow = "#b99a48"
+bright_green = "#7f8d5c"
+bright_cyan = "#6e8f8a"
+bright_blue = "#6a7b8c"
+bright_magenta = "#977589"
